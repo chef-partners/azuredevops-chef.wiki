@@ -1,0 +1,1 @@
+Add the VSTS/TFS variables for this environment to the Chef environment
