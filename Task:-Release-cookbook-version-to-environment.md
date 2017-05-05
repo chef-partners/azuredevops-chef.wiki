@@ -1,0 +1,1 @@
+Releases a cookbook by releasing the cookbook constraint on the specified Chef environment
