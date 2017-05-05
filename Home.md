@@ -2,4 +2,4 @@ The [Chef integration for Visual Studio Team Services](https://marketplace.visua
 
 This site provides detailed documentation on the released tasks.
 
-[Getting started](getting-started.md)
+[Getting Started](getting-started)
