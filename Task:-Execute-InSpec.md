@@ -1,0 +1,1 @@
+Execute InSpec on machines in a Deployment Group
