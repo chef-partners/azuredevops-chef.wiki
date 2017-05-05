@@ -15,4 +15,4 @@ This task runs in an Agent phase within the Release process, and takes all the v
 
 Example:
 
-Using the default settings for the task, a variable called `connection_string` created in a VSTS environment, will be available within a Chef recipe as `node['vsts_environment_variables']['connection_string']`
+Using the default settings for the task, a variable called `connection_string` created in a VSTS environment, will be available within a Chef recipe as ```node['vsts_environment_variables']['connection_string']```
