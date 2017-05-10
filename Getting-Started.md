@@ -1,4 +1,4 @@
-*These are draft notes only*
+Last updated: 10th May 2017 
 
 ## Prerequisites
 
