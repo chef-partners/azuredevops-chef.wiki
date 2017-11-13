@@ -15,3 +15,7 @@
 + [[Update Cookbook Version Number]]
 + [[Upload Cookbook to Chef Server]]
 + [[Publish Cookbook to Supermarket]]
+
+**Releases**
+
++ [[1.1.5]]

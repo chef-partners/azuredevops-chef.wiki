@@ -3,3 +3,9 @@ The [Chef integration for Visual Studio Team Services](https://marketplace.visua
 This site provides detailed documentation on the released tasks.
 
 [Getting Started](getting-started)
+
+# Releases
+
+We are continually developing and updating the extension. To keep track of the changes please refer to the release versions below or from the navigation.
+
+[[1.1.5]]
