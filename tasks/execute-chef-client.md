@@ -1,4 +1,4 @@
-Execute Chef Client on machines in a Deployment Group
+# Execute Chef Client on machines in a Deployment Group
 
 ## Settings
 

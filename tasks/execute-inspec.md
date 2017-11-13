@@ -1,4 +1,4 @@
-Execute InSpec on machines in a Deployment Group
+# Execute InSpec on machines in a Deployment Group
 
 ## Settings
 

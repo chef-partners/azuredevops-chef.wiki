@@ -1,4 +1,4 @@
-Upload a cookbook to Chef Server including dependencies
+# Upload a cookbook to Chef Server including dependencies
 
 ## Settings
 
