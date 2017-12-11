@@ -9,7 +9,9 @@
 **Tasks**
 
 + [[Add Variables to Chef Environment]]
++ [[Install ChefDK]]
 + [[Execute Chef Client]]
++ [[Install InSpec]]
 + [[Execute Inspec]]
 + [[Release Cookbook Version to Environment]]
 + [[Update Cookbook Version Number]]
@@ -18,4 +20,5 @@
 
 **Releases**
 
++ [[1.2.62]]
 + [[1.1.5]]

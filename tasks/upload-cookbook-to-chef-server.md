@@ -2,12 +2,14 @@
 
 ## Settings
 
-| Setting | Required | Default Value | Description |
-| --- | --- | --- | --- | 
-| Display name | yes | Upload cookbook to Chef Server (Chef) | Set the display name for this task | 
-| Chef Server endpoint | yes | | Select a valid Chef Server endpoint to use for this task |
-| Cookbook path | yes | `$(Build.SourcesDirectory)/cookbooks` | Enter the path of the cookbook to upload |
+| Setting | Group | Required | Default Value | Description |
+| --- | --- | --- | --- | --- |
+| Display name | | yes | Upload cookbook to Chef Server (Chef) | Set the display name for this task | 
+| Chef Server endpoint | | yes | | Select a valid Chef Server endpoint to use for this task |
+| Cookbook path | | yes | `$(Build.SourcesDirectory)/cookbooks` | Enter the path of the cookbook to upload |
+| Delete Private Key | Advanced | no | True | Remove the private key from the agent after completion |
 
+![Upload Cookbook Task Options](../images/upload-cookbook-task-options.png)
 ## Information
 
 ** Warning: this task is currently supported on Linux agents only **

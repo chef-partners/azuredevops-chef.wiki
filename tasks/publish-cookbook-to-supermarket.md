@@ -4,12 +4,15 @@ This task requires that a Chef Supermarket Endpoint has been created for the pro
 
 ## Settings
 
-| Setting | Required | Default Value | Description |
-| --- | --- | --- | --- | 
-| Display name | yes | Publish cookbook to Supermarket | Set the display name for this task | 
-| Chef Supermarket | yes | | Select a valid Chef Supermarket endpoint to use for this task |
-| Cookbook Name | yes | | Name of the cookbook to publish |
-| Cookbook path | yes | `$(Build.SourcesDirectory)/cookbooks` | Path to the cookbook. WOuld normally be the drop path |
+| Setting | Group | Required | Default Value | Description |
+| --- | --- | --- | --- | --- |
+| Display name | | yes | Publish cookbook to Supermarket | Set the display name for this task | 
+| Chef Supermarket | | yes | | Select a valid Chef Supermarket endpoint to use for this task |
+| Cookbook Name | | yes | | Name of the cookbook to publish |
+| Cookbook path | | yes | `$(Build.SourcesDirectory)/cookbooks` | Path to the cookbook. WOuld normally be the drop path |
+| Delete Private Key | Advanced | no | True | Remove the private key from the agent after completion |
+
+![Publish Cookbook to Supermarket Task Options](../images/publish-cookbook-supermarket-task-options.png)
 
 ## Information
 

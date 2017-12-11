@@ -2,11 +2,13 @@
 
 ## Settings
 
-| Setting | Required | Default Value | Description |
-| --- | --- | --- | --- | 
-| Display name | yes | Execute InSpec (Chef) | Set the display name for this task | 
-| Profile path | yes | $(System.ArtifactsDirectory)/cookbooks | Set a path to the InSpec profiles you wish to run |
+| Setting | Group | Required | Default Value | Description |
+| --- | --- | --- | --- | --- |
+| Display name | | yes | Execute InSpec (Chef) | Set the display name for this task | 
+| Profile path | | yes | $(System.ArtifactsDirectory)/cookbooks | Set a path to the InSpec profiles you wish to run |
+| InSpec Results File | Advanced | No | inspec.out | File that the results of the InSpec tests should be stored | 
 
+![Execute InSpec Task Options](../images/execute-inspec-task-options.png)
 ## Information
 
 This task will perform the equivalent of executing `inspec .` on the target machine and given a directory of InSpec profiles to run.  We recommend that this is performed via adding the task to a Deployment Group phase.

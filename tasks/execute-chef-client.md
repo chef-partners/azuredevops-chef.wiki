@@ -2,9 +2,12 @@
 
 ## Settings
 
-| Setting | Required | Default Value | Description |
-| --- | --- | --- | --- | 
-| Display name | yes | Execute Chef Client (Chef) | Set the display name for this task | 
+| Setting | Group | Required | Default Value | Description |
+| --- | --- | --- | --- | --- |
+| Display name | | yes | Execute Chef Client (Chef) | Set the display name for this task |
+| Log Level | Advanced | No | Info | Log level for `chef-client` |
+
+![Execute Chef-Client Task Options](../images/execute-chef-client-task-options.png)
 
 ## Information
 
