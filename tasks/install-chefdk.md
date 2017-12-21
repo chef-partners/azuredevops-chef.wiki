@@ -7,7 +7,7 @@ This task installs ChefDK on the build agent, which means that the setup of the 
 There are no settings that are required, however there are some "Advanced" settings that can be tweaked if the installation has to be handled differently in your environment.
 
 | Setting | Group | Required | Default Value | Description |
-|---------|----------|---------------|-------------|---
+|---------|----------|---------------|-------------|---|
 | Force Install | Advanced | No | False | Should ChefDK installation be forced even if already installed |
 | User Sudo | Advanced | No | True | On a Linux machine should `sudo` be used to install the software |
 | Channel | Advanced | No | Current | The channel from which ChefDK should be installed |

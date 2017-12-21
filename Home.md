@@ -13,6 +13,8 @@ There are a number of tasks in the extension, most of them work on Windows and L
 | Update Cookbook Version Number | Yes | Yes | Yes | Yes |
 | Upload Cookbook to Chef Server | Yes | Yes | Yes | Yes |
 | Install ChefDK | Yes | Yes | No | Yes |
+| Install Gem | Yes | Yes | Yes | Yes |
+| Execute Knife | Yes | Yes | Yes | Yes |
 | Add Variables to Chef Environment | Yes | Yes | Yes | Yes |
 | Release cookbook version to environment | Yes | Yes | Yes | Yes |
 | Install InSpec | Yes | Yes | No | Yes |
