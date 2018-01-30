@@ -15,6 +15,8 @@
 + [[Execute Inspec]]
 + [[Install Gem]]
 + [[Execute Knife]]
++ [[Linting]]
++ [[Test Kitchen]]
 + [[Release Cookbook Version to Environment]]
 + [[Update Cookbook Version Number]]
 + [[Upload Cookbook to Chef Server]]
