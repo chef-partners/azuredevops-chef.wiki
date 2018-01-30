@@ -28,5 +28,7 @@ There are a number of tasks in the extension, most of them work on Windows and L
 
 We are continually developing and updating the extension. To keep track of the changes please refer to the release versions below or from the navigation.
 
+[[1.4.16]]
+[[1.3.6]]
 [[1.2.62]]
 [[1.1.5]]
