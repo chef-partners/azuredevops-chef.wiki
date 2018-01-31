@@ -13,6 +13,9 @@ There are a number of tasks in the extension, most of them work on Windows and L
 | Update Cookbook Version Number | Yes | Yes | Yes | Yes |
 | Upload Cookbook to Chef Server | Yes | Yes | Yes | Yes |
 | Install ChefDK | Yes | Yes | No | Yes |
+| Linting | Yes | Yes | Yes | Yes |
+| Test Kitchen | Yes | Yes | Yes | Yes |
+| Install Cookbook Gems | Yes | Yes | Yes | Yes |
 | Install Gem | Yes | Yes | Yes | Yes |
 | Execute Knife | Yes | Yes | Yes | Yes |
 | Add Variables to Chef Environment | Yes | Yes | Yes | Yes |
@@ -28,7 +31,8 @@ There are a number of tasks in the extension, most of them work on Windows and L
 
 We are continually developing and updating the extension. To keep track of the changes please refer to the release versions below or from the navigation.
 
-[[1.4.16]]
-[[1.3.6]]
-[[1.2.62]]
-[[1.1.5]]
+- [[1.4.21]]
+- [[1.4.16]]
+- [[1.3.6]]
+- [[1.2.62]]
+- [[1.1.5]]
