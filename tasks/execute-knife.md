@@ -58,3 +58,10 @@ cookbook site share -m https://supermarket.example.com --config /tmp/knife.rb --
 ```
 
 NOTE: On Windows the path to the key file will be `c:\Windows\temp\vsts-task.pem`.
+
+## Further Example usages
+
+"knife arguments" to use knife to download data bags to your build agent using the admin user from the Chef Server endpoint:
+```
+download /data_bags --chef-repo-path $(Build.SourcesDirectory) -u {USERNAME} -s {URL}
+```
