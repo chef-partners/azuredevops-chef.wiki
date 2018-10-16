@@ -21,7 +21,7 @@ There are no settings that are required, however there are some "Advanced" setti
 
 ## Information
 
-In previous versions of the Chef Extension for VSTS we have advised that the agent be preinstalled with ChefDK. This meant a lot more work was required before the Chef tasks could be used. By adding this new task it is possible to install the ChefDK as part of the build pipeline.
+In previous versions of the Chef Extension for Azure DevOps we have advised that the agent be preinstalled with ChefDK. This meant a lot more work was required before the Chef tasks could be used. By adding this new task it is possible to install the ChefDK as part of the build pipeline.
 
 ## Agent Compatibility
 

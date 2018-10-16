@@ -1,6 +1,6 @@
 # Chef Supermarket Endpoint
 
-Another endpoint has been added to the extension. This allows VSTS to upload your cookbook to a Chef Supermarket, either public or private.
+Another endpoint has been added to the extension. This allows Azure DevOps to upload your cookbook to a Chef Supermarket, either public or private.
 
 The details on this endpoint are the same as the ones that are required for the Chef Server endpoint. It is a separate endpoint so that it is possible to configure different credentials for the upload.
 

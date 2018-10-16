@@ -6,7 +6,7 @@ This task allows three different types of litning to be performed on a cookbook.
  2. ChefSpec
  3. Foodcritic
 
-The task assumes that a `Rakefile` has been configured for the cookbook that has the required Rake tasks configured for this VSTS task to call.
+The task assumes that a `Rakefile` has been configured for the cookbook that has the required Rake tasks configured for this Azure DevOps task to call.
 
 # Settings
 

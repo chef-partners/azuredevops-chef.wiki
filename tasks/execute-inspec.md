@@ -14,7 +14,7 @@
 
 This task will perform the equivalent of executing `inspec .` on the target machine and given a directory of InSpec profiles to run.  We recommend that this is performed via adding the task to a Deployment Group phase.
 
-Output is returned in Junit-compatible format to a file `inspec.out` in the same location as the profiles.  This file can be imported using the built-in VSTS Test Results publishing task.
+Output is returned in Junit-compatible format to a file `inspec.out` in the same location as the profiles.  This file can be imported using the built-in Azure DevOps Test Results publishing task.
 
 This task now has the option to specify more options using the 'Arguments' input field. Additionally the task will check the version of InSpec that is being run and set the output options for the results file accordingly. For example in InSpec 2.0 the option to save results to a file was changed to `--reporter`. The task will always generate a JUnit results file.
 
