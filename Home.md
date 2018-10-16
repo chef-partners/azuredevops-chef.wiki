@@ -27,6 +27,12 @@ There are a number of tasks in the extension, most of them work on Windows and L
 
 **Note: ** To install ChefDK or InSpec on a Private Linux Agent then task process must be running as root or under an account that has passwordless sudo access. For a Private Windows Agent the process must be running with elevated privileges.
 
+# Extension Wide Behaviour
+
+In some scenarios it maybe necessary to run more than one Azure DevOps agent on one machine. In this situation, if the flag to remove the private key is selected on a task, one agent will complete before the other one and therefore remove the private key. This means that it will not be available for the other agent and thus the pipeline will fail.
+
+To allow this scenario to work, the extension will now name the private key filename based on the agent ID and, if available, the release environment name. This allows the task to work during the build phase and the release phase.
+
 # Releases
 
 We are continually developing and updating the extension. To keep track of the changes please refer to the release versions below or from the navigation.
@@ -36,3 +42,5 @@ We are continually developing and updating the extension. To keep track of the c
 - [[1.3.6]]
 - [[1.2.62]]
 - [[1.1.5]]
+- [[1.6.1]]
+- [[1.6.13]]
