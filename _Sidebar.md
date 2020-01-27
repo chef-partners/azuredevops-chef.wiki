@@ -24,7 +24,7 @@
 
 **Guides**
 
-+ [[Azure DevOps Pipeline YAML File]]
++ [[Azure DevOps Pipelines]]
 
 **Releases**
 
