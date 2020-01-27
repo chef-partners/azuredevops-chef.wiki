@@ -22,6 +22,10 @@
 + [[Upload Cookbook to Chef Server]]
 + [[Publish Cookbook to Supermarket]]
 
+**Guides**
+
++ [[Azure DevOps Pipeline YAML File]]
+
 **Releases**
 
 + [[1.6.1]]
